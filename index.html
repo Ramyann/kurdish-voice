@@ -8,25 +8,7 @@
 <style>body{font-family:system-ui,sans-serif;max-width:32rem;margin:4rem auto;padding:0 1rem;line-height:1.6;text-align:center}</style>
 </head>
 <body>
-<p>پەڕەی تۆمارکردن دەکرێتەوە…</p>
-<p><a id="go" href="https://zen-class-analytical-computed.trycloudflare.com/?k=6RFNU8NTNGbWCrJcMNUqzA">ئەگەر نەکرایەوە، لێرە دابگرە</a></p>
-<p lang="en" dir="ltr">Opening the recording page… <a id="go-en" href="https://zen-class-analytical-computed.trycloudflare.com/?k=6RFNU8NTNGbWCrJcMNUqzA">tap here if it doesn't open</a>.</p>
-<script>
-(function () {
-  var fallback = "https://zen-class-analytical-computed.trycloudflare.com/?k=6RFNU8NTNGbWCrJcMNUqzA", done = false;
-  function go(url) {
-    if (done) return;
-    if (!/^https:\/\/[a-z0-9-]+\.trycloudflare\.com\/\?k=[A-Za-z0-9_-]+$/.test(url)) url = fallback;
-    done = true;
-    document.getElementById("go").href = document.getElementById("go-en").href = url;
-    location.replace(url);
-  }
-  fetch("https://api.github.com/repos/Ramyann/kurdish-voice/contents/current.txt?t=" + Date.now(),
-        { headers: { Accept: "application/vnd.github.raw" }, cache: "no-store" })
-    .then(function (r) { return r.ok ? r.text() : Promise.reject(r.status); })
-    .then(function (t) { go(t.trim()); }, function () { go(fallback); });
-  setTimeout(function () { go(fallback); }, 5000);
-})();
-</script>
+<p>تۆمارکردن کۆتایی هاتووە. سوپاس بۆ گرنگیپێدانتان.</p>
+<p lang="en" dir="ltr">Recording has ended. Thank you for your interest.</p>
 </body>
 </html>
